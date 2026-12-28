@@ -1,0 +1,24 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Cloud Greeting App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Welcome to My Cloud App</h1>
+
+        <p>Please enter your name below:</p>
+
+        <input type="text" id="username" placeholder="Enter your name">
+
+        <button onclick="showGreeting()">Submit</button>
+
+        <h2 id="greeting"></h2>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
